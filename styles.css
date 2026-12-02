@@ -229,3 +229,33 @@ section p a {
 section p a:hover {
     text-decoration-thickness: 2px;
 }
+/* ========== Timeline ========== */
+.timeline-list {
+    list-style: none;
+    max-width: 75ch;
+    margin: 0 auto;
+}
+
+.timeline-list li {
+    display: flex;
+    gap: 1rem;
+    padding: 0.5rem 0;
+}
+
+.timeline-date {
+    flex: 0 0 5.5rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.timeline-text a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+    .timeline-list li {
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+}
