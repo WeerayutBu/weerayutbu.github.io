@@ -246,6 +246,7 @@ section p a:hover {
 
 .timeline-date {
     flex: 0 0 5rem;
+    text-align: right;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
 }
@@ -259,6 +260,10 @@ section p a:hover {
     .timeline-list li {
         flex-direction: column;
         gap: 0.1rem;
+    }
+
+    .timeline-date {
+        text-align: left;
     }
 }
 
@@ -301,4 +306,32 @@ section p a:hover {
     background: #fff3c4;
     color: #5a4a00;
     vertical-align: 1px;
+}
+
+/* Show older news toggle */
+.timeline-list li[hidden] {
+    display: none;
+}
+
+.news-toggle {
+    display: block;
+    margin: 0.75rem auto 0;
+    padding: 0.3rem 0.9rem;
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--text);
+    background: #fafafa;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.news-toggle:hover {
+    background: #f3f3f3;
+    border-color: #d5d5d5;
+}
+
+.news-toggle[hidden] {
+    display: none;
 }
