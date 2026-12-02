@@ -277,3 +277,9 @@ section p a:hover {
     background: #f3f3f3;
     border-color: #d5d5d5;
 }
+
+.header-text a.org-link {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
