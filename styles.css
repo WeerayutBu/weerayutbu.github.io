@@ -239,11 +239,13 @@ section p a:hover {
 .timeline-list li {
     display: flex;
     gap: 1rem;
-    padding: 0.5rem 0;
+    padding: 0.4rem 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
 }
 
 .timeline-date {
-    flex: 0 0 5.5rem;
+    flex: 0 0 5rem;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
 }
@@ -282,4 +284,21 @@ section p a:hover {
     color: inherit;
     text-decoration: underline;
     text-underline-offset: 3px;
+}
+
+/* Timeline highlights */
+.timeline-text strong {
+    font-weight: 600;
+}
+
+.timeline-text .badge {
+    display: inline-block;
+    margin-left: 0.25rem;
+    padding: 0 0.45rem;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    border-radius: 999px;
+    background: #fff3c4;
+    color: #5a4a00;
+    vertical-align: 1px;
 }
