@@ -23,6 +23,8 @@ body {
     background: var(--bg);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 /* ========== Layout ========== */
@@ -257,13 +259,17 @@ section p a:hover {
 }
 
 @media (max-width: 768px) {
+    /* Keep date beside the text (narrow column) instead of on its own line */
     .timeline-list li {
-        flex-direction: column;
-        gap: 0.1rem;
+        gap: 0.6rem;
+        padding: 0.3rem 0;
+        line-height: 1.45;
     }
 
     .timeline-date {
-        text-align: left;
+        flex-basis: 3.9rem;
+        font-size: 0.8rem;
+        padding-top: 0.05rem;
     }
 }
 
@@ -356,5 +362,64 @@ section p a:hover {
 @media (max-width: 600px) {
     section p {
         text-align: left;
+    }
+}
+
+/* ========== Compact spacing on phones ========== */
+@media (max-width: 600px) {
+    body {
+        line-height: 1.5;
+    }
+
+    header {
+        padding: 1.25rem 0 0.75rem;
+    }
+
+    .header-content {
+        gap: 0.6rem;
+        margin-bottom: 0.25rem;
+    }
+
+    .profile-photo {
+        width: 96px;
+        height: 96px;
+    }
+
+    .header-text h1 {
+        line-height: 1.25;
+        margin-bottom: 0.25rem;
+    }
+
+    .header-text h1 .name-th {
+        display: block;
+        margin: 0.15rem 0 0;
+    }
+
+    .header-text > p {
+        margin-bottom: 0.3rem;
+    }
+
+    .contact-links {
+        line-height: 1.9;
+    }
+
+    main {
+        padding-top: 0.25rem;
+    }
+
+    section {
+        padding: 1rem 0;
+    }
+
+    section h2 {
+        margin-bottom: 0.5rem;
+    }
+
+    section p {
+        margin-bottom: 0.7rem;
+    }
+
+    section p:last-child {
+        margin-bottom: 0;
     }
 }
